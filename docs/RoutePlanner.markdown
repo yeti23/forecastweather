@@ -6,7 +6,7 @@ nav_order: 3
 ---
 # Créer un parcours
 
-Forecast weather permet de tracer une route puis de sauvegarder.
+Forecast Workout permet de tracer une route puis de sauvegarder.
 
 ![]({{ site.baseurl }}/assets/images/Route-create.png)
 
@@ -26,7 +26,7 @@ On top: Save, Cancel, Out & back, Close loop
 
 ![]({{ site.baseurl }}/assets/images/Route-topbutton.png)
 
-1. Save: save current route to Forecast weather;
+1. Save: save current route to Forecast Workout;
 2. Cancel: cancel current route;
 3. Out & back: reverse route to start point;
 4. Close loop: find a route to start point.

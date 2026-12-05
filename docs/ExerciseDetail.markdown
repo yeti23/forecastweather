@@ -6,7 +6,7 @@ nav_order: 4
 ---
 # Exercise detail
 
-Forecast Weather sur Mac propose une liste d’options en haut de la carte.
+Forecast Workout sur Mac propose une liste d’options en haut de la carte.
 
 ![]({{ site.baseurl }}/assets/images/Detailexercice-boutonMac.png)
 

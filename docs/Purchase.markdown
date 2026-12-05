@@ -17,7 +17,7 @@ Vous pouvez arrêter l’abonnement à tout moment dans Manage subscription.
 <br>
 
 ## Missing a Purchase
-Vous devez utiliser le bouton “Restore purchase” qui est présent dans l’option “Upgrade” des préférences pour récupérer votre achat.
+Vous devez utiliser le bouton “Restore purchase”, situé dans les préférences pour récupérer votre achat.
 <br>
 ## Request a Refund
 Vous pouvez demander un remboursement directement dans les préférences.

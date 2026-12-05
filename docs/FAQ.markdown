@@ -6,9 +6,9 @@ nav_order: 7
 ---
 
 # FAQ
- - What is Forecast Weather?
+ - What is Forecast Workout?
  
-    > Forecast Weather est une application pour vous permettre de suivre la météo sur toute la distance d’un parcours.
+    > Forecast Workout est une application pour vous permettre de suivre la météo sur toute la distance d’un parcours.
 <br><br>
 - How do I add a route
     > Vous pouvez utiliser iCloud Drive, par email, ou importer un parcours d’Apple Fitness (uniquement iPhone et iPad).
@@ -21,18 +21,18 @@ nav_order: 7
 
     > Forecast Workout permet de tracer une route puis de l’enregistrer si vous ne pouvez pas importer un fichier.
 <br><br>
-- Quels sont les points forts de Forecast Weather ?
+- Quels sont les points forts de Forecast Workout ?
 
     > Toutes les prévisions météo (direction et vitesse du vent, température, précipitation, …) sont calculées sur chaque point en tenant compte de l’heure de départ et d’arrivée.
 <br><br>
-- Qu’est-ce que Forecast weather ne fait pas ?
+- Qu’est-ce que Forecast Workout ne fait pas ?
 
-    > Forecast weather n’est pas une application de Fitness, ni de direction GPS.
+    > Forecast Workout n’est pas une application de Fitness, ni de direction GPS.
     <br><br>
 - Les recommandations prennent trop de temps à s'afficher sur mon appareil
 
     > les versions de iOS 27 et macOS 27 sont 30 % plus rapide que sur iOS/macOS 26.
     <br><br>
-- Can the ForecastWeather app be used to create exercises ?
+- Can the ForecastWorkout app be used to create exercises ?
 
     > Oui, vous pouvez tracer une route, l’exporter au format GPX, puis l’importer vers une application Fitness pour un entraînement ou un suivi GPS.

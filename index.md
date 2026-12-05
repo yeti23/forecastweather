@@ -5,13 +5,13 @@ nav_order: 1
 ---
 
 # Purpose of the app
-L’application Forecast weather permet de vérifier les données météos d’un parcours, en particulier la vitesse et la direction du vent. Forecast weather peut aussi fournir des recommandations pour les appareils compatibles avec Apple Intelligence.
+L’application Forecast Workout permet de vérifier les données météos d’un parcours, en particulier la vitesse et la direction du vent. Forecast Workout peut aussi fournir des recommandations pour les appareils compatibles avec Apple Intelligence.
 
 # Prerequisites
 A macOS, an iPhone, or an iPad with minimum version 26.
 
-# Why use Forecast weather?
-Forecast weather vous permet de créer des parcours, ou de les importer. Vous pouvez ensuite vérifier la météo sur la totalité du parcours et vérifier la difficulté avec le dénivelé.
+# Why use Forecast Workout?
+Forecast Workout vous permet de créer des parcours, ou de les importer. Vous pouvez ensuite vérifier la météo sur la totalité du parcours et vérifier la difficulté avec le dénivelé.
 
 # How it works?
 1. ![alt text]({{ site.baseurl }}/assets/images/icon/plus.png) Importer un parcours au format GPX ou FIT, sinon tracer un parcours.
