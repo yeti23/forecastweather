@@ -2,7 +2,7 @@
 layout: page
 title: FAQ
 permalink: /FAQ/
-nav_order: 7
+nav_order: 8
 ---
 
 # FAQ
@@ -11,7 +11,7 @@ nav_order: 7
     > Forecast Workout est une application pour vous permettre de suivre la météo sur toute la distance d’un parcours.
 <br><br>
 - How do I add a route
-    > Vous pouvez utiliser iCloud Drive, par email, ou importer un parcours d’Apple Fitness (uniquement iPhone et iPad).
+    > Vous pouvez utiliser iCloud Drive, par email, ou importer un parcours d’Apple Fitness (uniquement iPhone et iPad), ou avec Ride With GPS.
 <br><br>
 - Quels sont les formats supportés ?
 

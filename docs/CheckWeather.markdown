@@ -16,13 +16,13 @@ Les alertes météo éventuelles sont affichées sous les prévisions horaires.
 ![]({{ site.baseurl }}/assets/images/weather-alerts.png)
 
 ## Recommandation météo
-Forecast weather fournit des recommandations sur la journée.
+Forecast Workout fournit un résumé et des recommandations sur la journée.
 
 ![]({{ site.baseurl }}/assets/images/weather-recommandation.png)<br>
 Cette option est disponible sur les appareils compatibles avec Apple Intelligence.
 
 ## Données météo sur tout le parcours
-En validant les prévisions de la journée, Forecast weather trace la direction du vent sur différents points sur la carte.
+En validant les prévisions de la journée, Forecast Workout trace la direction du vent sur les différents points sur la carte.
 
 ![]({{ site.baseurl }}/assets/images/weather-wind.png)<br>
 En sélectionnant un point, une vue s’affiche avec les informations suivantes :

@@ -6,7 +6,7 @@ nav_order: 3
 ---
 # Créer un parcours
 
-Forecast Workout permet de tracer une route puis de sauvegarder.
+Forecast Workout permet de tracer une route puis de la sauvegarder.
 
 ![]({{ site.baseurl }}/assets/images/Route-create.png)
 
@@ -22,20 +22,18 @@ Il suffit de toucher une route (ou un clic) pour que la route ce trace et place 
 ![]({{ site.baseurl }}/assets/images/Route-point.png)
 
 ## Les options
-On top: Save, Cancel, Out & back, Close loop
-
 ![]({{ site.baseurl }}/assets/images/Route-topbutton.png)
 
-1. Save: save current route to Forecast Workout;
-2. Cancel: cancel current route;
-3. Out & back: reverse route to start point;
-4. Close loop: find a route to start point.
+1. Remove current route
+2. Undo last point
+3. Center the map
+4. View distance, time estimated, and elevation
+5. Out & back: reverse the route to start point
+6. Close loop: find a route to the start point
+7. Save current route to Forecast Workout
 
-On the map: Undo, center the map, view elevation
-
-![]({{ site.baseurl }}/assets/images/Route-mapbutton.png)
-
-## Trace info
-Le temps estimé est un temps calculé réalisable sur une randonnée en vélo.
+## Info
+Le temps estimé est un temps calculé sur une randonnée en vélo.
+Il n'y a pas de temps estimé pour un parcours VTT ou Gravel.
 
 ![]({{ site.baseurl }}/assets/images/Route-tracedetail.png)
