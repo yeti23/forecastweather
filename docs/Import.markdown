@@ -10,13 +10,15 @@ Vous pouvez importer des fichiers aux formats GPX ou FIT. Sous iPhone et iPad, v
 
 ![]({{ site.baseurl }}/assets/images/Import.png)
 
-Seuls les exercices Apple Fitness comportant un tracé peuvent être importés.
+Les exercices d’Apple Fitness peuvent être importé à condition qu’ils possèdent un tracé.
 
 ![]({{ site.baseurl }}/assets/images/Import_fitness.png)
 
 Les parcours et les exercices de Ride With GPS peuvent être importés.
 
-![]({{ site.baseurl }}/assets/images/Import_fitness.png)
+![]({{ site.baseurl }}/assets/images/Import_ridewithgps.png)
+
+## Visualisation
 
 Les exercices peuvent être visualisés sous forme de liste ou de tableau.
 

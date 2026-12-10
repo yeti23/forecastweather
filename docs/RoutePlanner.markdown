@@ -8,8 +8,6 @@ nav_order: 3
 
 Forecast Workout permet de tracer une route puis de la sauvegarder.
 
-![]({{ site.baseurl }}/assets/images/Route-create.png)
-
 ## Point de départ
 Vous renseigner l’adresse de départ.
 
@@ -27,12 +25,12 @@ Il suffit de toucher une route (ou un clic) pour que la route ce trace et place 
 1. Remove current route
 2. Undo last point
 3. Center the map
-4. View distance, time estimated, and elevation
+4. Info.: view distance, time estimated, and elevation
 5. Out & back: reverse the route to start point
 6. Close loop: find a route to the start point
 7. Save current route to Forecast Workout
 
-## Info
+## Route info
 Le temps estimé est un temps calculé sur une randonnée en vélo.
 Il n'y a pas de temps estimé pour un parcours VTT ou Gravel.
 

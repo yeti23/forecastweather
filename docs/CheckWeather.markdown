@@ -11,12 +11,12 @@ Forecast weather récupère les données d’une journée. Vous devez renseigner
 ![]({{ site.baseurl }}/assets/images/weather-datetime.png)
 
 ## Weather alerts
-Les alertes météo éventuelles sont affichées sous les prévisions horaires.
+Les éventuelles alertes météo sont affichées sous les prévisions horaires.
 
 ![]({{ site.baseurl }}/assets/images/weather-alerts.png)
 
-## Recommandation météo
-Forecast Workout fournit un résumé et des recommandations sur la journée.
+## Résumé et recommandation
+Forecast Workout fournit un résumé et des recommandations pour une sortie vélo sur la journée.
 
 ![]({{ site.baseurl }}/assets/images/weather-recommandation.png)<br>
 Cette option est disponible sur les appareils compatibles avec Apple Intelligence.
