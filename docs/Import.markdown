@@ -6,7 +6,7 @@ nav_order: 2
 ---
 # IMPORTER UN PARCOURS
 
-Vous pouvez importer des fichiers aux formats GPX ou FIT. Sous iPhone et iPad, vous pouvez importer des parcours présents dans Apple Fitness. Utiliser le bouton “+”. Les parcours et les activités de Ride With GPS sont supportés.
+Vous pouvez importer des fichiers aux formats GPX ou FIT. Les formats GPX Waypoint(<wpt> et Route(<rte>) ne sont pas supportés, uniquement les formats Track (<trk>). Sous iPhone et iPad, vous pouvez importer des parcours présents dans Apple Fitness. Utiliser le bouton “+”. Les parcours et les activités de Ride With GPS sont supportés.
 
 ![]({{ site.baseurl }}/assets/images/Import.png)
 

@@ -27,6 +27,6 @@ D'autres options sont disponibles :
 Sur macOS, certaines fonctionnalités sont disponibles dans le menu, comme le graphe de l'élévation.
 
 ## Visualiser l’élévation
-Le graphe de l’élévation affiche pour un point donnée, la durée, la distance, l'élévation, et la pente..
+Le graphe de l’élévation affiche pour un point donnée, la durée, la distance, l'élévation, et la pente.
 
 ![alt text]({{ site.baseurl }}/assets/images/Detailexercice-elevation.png)

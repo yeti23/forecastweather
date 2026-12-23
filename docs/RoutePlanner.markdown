@@ -6,7 +6,7 @@ nav_order: 3
 ---
 # Créer un parcours
 
-Forecast Workout permet de tracer une route puis de la sauvegarder.
+Workout Weather permet de tracer une route puis de la sauvegarder.
 
 ## Point de départ
 Vous renseigner l’adresse de départ.
